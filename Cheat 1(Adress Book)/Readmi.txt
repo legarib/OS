@@ -1,0 +1,65 @@
+
+
+ #!/bin/bash~
+ chmod 777 address_book.sh
+./address_book.sh
+
+
+
+
+
+
+Run it again:
+
+./address_book.sh
+
+Now follow these steps inside the program:
+🪄 Step 1: Create the address book
+
+Enter your choice [1-6]: 1
+
+You’ll see:
+
+This will erase existing address book. Are you sure? (y/N):
+
+Type y and press Enter.
+🪄 Step 2: Add a new record
+
+Enter your choice [1-6]: 3
+Enter Name: John
+Enter Phone: 9876543210
+Enter Email: john@example.com
+Record inserted.
+
+🪄 Step 3: View records
+
+Enter your choice [1-6]: 2
+---- Address Book ----
+ 1) John                     | 9876543210      | john@example.com
+----------------------
+
+🪄 Step 4: Modify a record
+
+Enter your choice [1-6]: 5
+Enter exact Name to modify: John
+Current record(s):
+John | 9876543210 | john@example.com
+Enter new Name (leave empty to keep unchanged): John
+Enter new Phone (leave empty to keep unchanged): 9999999999
+Enter new Email (leave empty to keep unchanged):
+Record(s) for 'John' modified. Backup saved in ./backups.
+
+🪄 Step 5: Delete a record
+
+Enter your choice [1-6]: 4
+Enter exact Name to delete: John
+Found the following record(s):
+John | 9999999999 | john@example.com
+Are you sure you want to delete? (y/N): y
+Deleted record(s) for 'John'. Backup saved in ./backups.
+
+🪄 Step 6: Exit
+
+Enter your choice [1-6]: 6
+Goodbye!
+
